@@ -1,0 +1,316 @@
+2025-08-05 04:28:40.900 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 04:29:07.342 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 04:29:07.375 [main] INFO  pages.LoginPage - LoginPage initialized
+2025-08-05 04:29:07.891 [main] INFO  pages.LoginPage - Setting username: admin
+2025-08-05 04:29:07.995 [main] INFO  pages.LoginPage - Username set successfully
+2025-08-05 04:29:07.998 [main] INFO  pages.LoginPage - Setting password
+2025-08-05 04:29:08.120 [main] INFO  pages.LoginPage - Password set successfully
+2025-08-05 04:29:08.122 [main] INFO  pages.LoginPage - Setting captcha code
+2025-08-05 04:29:08.245 [main] INFO  pages.LoginPage - Captcha code set successfully: 43
+2025-08-05 04:29:08.248 [main] INFO  pages.LoginPage - Clicking submit button
+2025-08-05 04:29:08.321 [main] INFO  pages.LoginPage - Submit button clicked successfully
+2025-08-05 04:29:08.339 [main] INFO  pages.LoginPage - Login process completed
+2025-08-05 04:29:11.163 [main] INFO  hooks.Hooks - Scenario passed: Login with case-sensitive username
+2025-08-05 04:29:12.054 [main] INFO  hooks.Hooks - Screenshot captured: Login with case-sensitive username
+2025-08-05 04:29:12.349 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 04:29:13.213 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 04:29:13.215 [main] INFO  pages.LoginPage - LoginPage initialized
+2025-08-05 04:29:14.640 [main] INFO  pages.LoginPage - Setting username: wrongUser
+2025-08-05 04:29:14.735 [main] INFO  pages.LoginPage - Username set successfully
+2025-08-05 04:29:14.737 [main] INFO  pages.LoginPage - Setting password
+2025-08-05 04:29:14.814 [main] INFO  pages.LoginPage - Password set successfully
+2025-08-05 04:29:14.816 [main] INFO  pages.LoginPage - Clicking submit button
+2025-08-05 04:29:14.872 [main] INFO  pages.LoginPage - Submit button clicked successfully
+2025-08-05 04:29:14.954 [main] INFO  hooks.Hooks - Scenario passed: Login with invalid username and valid password
+2025-08-05 04:29:15.166 [main] INFO  hooks.Hooks - Screenshot captured: Login with invalid username and valid password
+2025-08-05 04:29:15.368 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 04:29:16.091 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 04:29:16.100 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 04:29:22.832 [main] INFO  pages.StudentRegistrationPage - Setting student name: Arjit Gautam
+2025-08-05 04:29:22.925 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 04:29:22.925 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Demo
+2025-08-05 04:29:23.015 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 04:29:23.015 [main] INFO  pages.StudentRegistrationPage - Setting contact number: 9876543210
+2025-08-05 04:29:23.104 [main] INFO  pages.StudentRegistrationPage - Contact number set successfully
+2025-08-05 04:29:23.104 [main] INFO  pages.StudentRegistrationPage - Setting email ID: dummy@gmail.com
+2025-08-05 04:29:23.190 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 04:29:23.190 [main] INFO  pages.StudentRegistrationPage - Selecting department: ECE
+2025-08-05 04:29:23.283 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 04:29:23.283 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 26/November/2002
+2025-08-05 04:29:23.283 [main] INFO  pages.StudentRegistrationPage - Selecting day: 26
+2025-08-05 04:29:23.384 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 04:29:23.384 [main] INFO  pages.StudentRegistrationPage - Selecting month: November
+2025-08-05 04:29:23.481 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 04:29:23.481 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2002
+2025-08-05 04:29:23.566 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 04:29:23.566 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 04:29:23.566 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Male
+2025-08-05 04:29:23.638 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 04:29:23.638 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 04:29:23.737 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 04:29:23.737 [main] INFO  pages.StudentRegistrationPage - Selecting city: Chennai
+2025-08-05 04:29:23.827 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 04:29:23.827 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 04:29:23.904 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 04:29:23.904 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 80
+2025-08-05 04:29:24.004 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 04:29:24.004 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 85
+2025-08-05 04:29:24.074 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 04:29:24.074 [main] INFO  pages.StudentRegistrationPage - Clicking photo button
+2025-08-05 04:29:24.134 [main] INFO  pages.StudentRegistrationPage - Photo button clicked successfully
+2025-08-05 04:29:26.234 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 04:29:26.304 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 04:29:28.328 [main] INFO  hooks.Hooks - Scenario passed: Test 1 - Register first student from Excel data
+2025-08-05 04:29:28.504 [main] INFO  hooks.Hooks - Screenshot captured: Test 1 - Register first student from Excel data
+2025-08-05 04:29:28.731 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 04:29:29.451 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 04:29:29.452 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 04:29:36.439 [main] INFO  pages.StudentRegistrationPage - Setting student name: Dushyant Mehta
+2025-08-05 04:29:36.536 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 04:29:36.536 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Demo
+2025-08-05 04:29:36.630 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 04:29:36.630 [main] INFO  pages.StudentRegistrationPage - Setting contact number: 9876543210
+2025-08-05 04:29:36.720 [main] INFO  pages.StudentRegistrationPage - Contact number set successfully
+2025-08-05 04:29:36.720 [main] INFO  pages.StudentRegistrationPage - Setting email ID: dosa@gmail.com
+2025-08-05 04:29:36.799 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 04:29:36.799 [main] INFO  pages.StudentRegistrationPage - Selecting department: CSE
+2025-08-05 04:29:36.889 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 04:29:36.889 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 16/February/2002
+2025-08-05 04:29:36.889 [main] INFO  pages.StudentRegistrationPage - Selecting day: 16
+2025-08-05 04:29:36.965 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 04:29:36.965 [main] INFO  pages.StudentRegistrationPage - Selecting month: February
+2025-08-05 04:29:37.034 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 04:29:37.034 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2002
+2025-08-05 04:29:37.118 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 04:29:37.119 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 04:29:37.119 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Male
+2025-08-05 04:29:37.174 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 04:29:37.174 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 04:29:37.262 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 04:29:37.262 [main] INFO  pages.StudentRegistrationPage - Selecting city: Chennai
+2025-08-05 04:29:37.334 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 04:29:37.334 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 04:29:37.413 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 04:29:37.413 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 82
+2025-08-05 04:29:37.496 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 04:29:37.496 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 77
+2025-08-05 04:29:37.564 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 04:29:37.564 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 04:29:37.621 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 04:29:37.654 [main] INFO  hooks.Hooks - Scenario passed: Test 2 - Register second student from Excel data
+2025-08-05 04:29:37.847 [main] INFO  hooks.Hooks - Screenshot captured: Test 2 - Register second student from Excel data
+2025-08-05 04:29:38.040 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 04:29:38.863 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 04:29:38.865 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 04:29:44.794 [main] INFO  pages.StudentRegistrationPage - Setting student name: Shanti Devi
+2025-08-05 04:29:44.882 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 04:29:44.883 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Test
+2025-08-05 04:29:44.964 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 04:29:44.964 [main] INFO  pages.StudentRegistrationPage - Setting email ID: shanti@gmail.com
+2025-08-05 04:29:45.072 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 04:29:45.072 [main] INFO  pages.StudentRegistrationPage - Selecting department: CSE
+2025-08-05 04:29:45.163 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 04:29:45.163 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 12/March/2001
+2025-08-05 04:29:45.163 [main] INFO  pages.StudentRegistrationPage - Selecting day: 12
+2025-08-05 04:29:45.234 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 04:29:45.234 [main] INFO  pages.StudentRegistrationPage - Selecting month: March
+2025-08-05 04:29:45.307 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 04:29:45.307 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2001
+2025-08-05 04:29:45.381 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 04:29:45.381 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 04:29:45.381 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Female
+2025-08-05 04:29:45.435 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 04:29:45.435 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 04:29:45.503 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 04:29:45.503 [main] INFO  pages.StudentRegistrationPage - Selecting city: Coimbatore
+2025-08-05 04:29:45.581 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 04:29:45.581 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 04:29:45.664 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 04:29:45.664 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 81
+2025-08-05 04:29:45.737 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 04:29:45.744 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 80
+2025-08-05 04:29:45.817 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 04:29:45.817 [main] INFO  pages.StudentRegistrationPage - Clicking photo button
+2025-08-05 04:29:45.863 [main] INFO  pages.StudentRegistrationPage - Photo button clicked successfully
+2025-08-05 04:29:47.954 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 04:29:47.995 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 04:29:48.030 [main] INFO  hooks.Hooks - Scenario passed: Test 3 - Register third student from Excel data
+2025-08-05 04:29:48.185 [main] INFO  hooks.Hooks - Screenshot captured: Test 3 - Register third student from Excel data
+2025-08-05 05:23:18.666 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 05:23:18.887 [main] ERROR hooks.Hooks - Failed to setup browser: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: driver.version: EdgeDriver
+2025-08-05 05:23:18.902 [main] ERROR hooks.Hooks - Scenario failed: Login with case-sensitive username
+2025-08-05 05:23:18.904 [main] ERROR hooks.Hooks - Error during teardown: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "hooks.Hooks.driver" is null
+2025-08-05 05:23:18.912 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 05:23:18.969 [main] ERROR hooks.Hooks - Failed to setup browser: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: driver.version: EdgeDriver
+2025-08-05 05:23:18.971 [main] ERROR hooks.Hooks - Scenario failed: Login with invalid username and valid password
+2025-08-05 05:23:18.972 [main] ERROR hooks.Hooks - Error during teardown: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "hooks.Hooks.driver" is null
+2025-08-05 05:23:18.979 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 05:23:19.036 [main] ERROR hooks.Hooks - Failed to setup browser: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: driver.version: EdgeDriver
+2025-08-05 05:23:19.038 [main] ERROR hooks.Hooks - Scenario failed: Test 1 - Register first student from Excel data
+2025-08-05 05:23:19.038 [main] ERROR hooks.Hooks - Error during teardown: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "hooks.Hooks.driver" is null
+2025-08-05 05:23:19.040 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 05:23:19.100 [main] ERROR hooks.Hooks - Failed to setup browser: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: driver.version: EdgeDriver
+2025-08-05 05:23:19.102 [main] ERROR hooks.Hooks - Scenario failed: Test 2 - Register second student from Excel data
+2025-08-05 05:23:19.102 [main] ERROR hooks.Hooks - Error during teardown: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "hooks.Hooks.driver" is null
+2025-08-05 05:23:19.104 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 05:23:19.169 [main] ERROR hooks.Hooks - Failed to setup browser: Unable to obtain: msedgedriver, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_138_WINDOWS)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: driver.version: EdgeDriver
+2025-08-05 05:23:19.172 [main] ERROR hooks.Hooks - Scenario failed: Test 3 - Register third student from Excel data
+2025-08-05 05:23:19.172 [main] ERROR hooks.Hooks - Error during teardown: Cannot invoke "org.openqa.selenium.WebDriver.quit()" because "hooks.Hooks.driver" is null
+2025-08-05 11:47:05.823 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 11:47:23.724 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 11:47:23.757 [main] INFO  pages.LoginPage - LoginPage initialized
+2025-08-05 11:47:25.052 [main] INFO  pages.LoginPage - Setting username: admin
+2025-08-05 11:47:25.437 [main] INFO  pages.LoginPage - Username set successfully
+2025-08-05 11:47:25.443 [main] INFO  pages.LoginPage - Setting password
+2025-08-05 11:47:25.845 [main] INFO  pages.LoginPage - Password set successfully
+2025-08-05 11:47:25.846 [main] INFO  pages.LoginPage - Setting captcha code
+2025-08-05 11:47:26.051 [main] INFO  pages.LoginPage - Captcha code set successfully: 209
+2025-08-05 11:47:26.053 [main] INFO  pages.LoginPage - Clicking submit button
+2025-08-05 11:47:26.162 [main] INFO  pages.LoginPage - Submit button clicked successfully
+2025-08-05 11:47:26.177 [main] INFO  pages.LoginPage - Login process completed
+2025-08-05 11:47:27.955 [main] INFO  hooks.Hooks - Scenario passed: Login with case-sensitive username
+2025-08-05 11:47:29.557 [main] INFO  hooks.Hooks - Screenshot captured: Login with case-sensitive username
+2025-08-05 11:47:30.317 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 11:47:31.193 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 11:47:31.195 [main] INFO  pages.LoginPage - LoginPage initialized
+2025-08-05 11:47:31.664 [main] INFO  pages.LoginPage - Setting username: wrongUser
+2025-08-05 11:47:31.844 [main] INFO  pages.LoginPage - Username set successfully
+2025-08-05 11:47:31.846 [main] INFO  pages.LoginPage - Setting password
+2025-08-05 11:47:32.025 [main] INFO  pages.LoginPage - Password set successfully
+2025-08-05 11:47:32.026 [main] INFO  pages.LoginPage - Clicking submit button
+2025-08-05 11:47:32.147 [main] INFO  pages.LoginPage - Submit button clicked successfully
+2025-08-05 11:47:32.225 [main] INFO  hooks.Hooks - Scenario passed: Login with invalid username and valid password
+2025-08-05 11:47:32.477 [main] INFO  hooks.Hooks - Screenshot captured: Login with invalid username and valid password
+2025-08-05 11:47:32.791 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 11:47:33.743 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 11:47:33.748 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 11:47:38.250 [main] INFO  pages.StudentRegistrationPage - Setting student name: Arjit Gautam
+2025-08-05 11:47:38.389 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 11:47:38.389 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Demo
+2025-08-05 11:47:38.599 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 11:47:38.599 [main] INFO  pages.StudentRegistrationPage - Setting contact number: 9876543210
+2025-08-05 11:47:38.821 [main] INFO  pages.StudentRegistrationPage - Contact number set successfully
+2025-08-05 11:47:38.821 [main] INFO  pages.StudentRegistrationPage - Setting email ID: dummy@gmail.com
+2025-08-05 11:47:39.001 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 11:47:39.002 [main] INFO  pages.StudentRegistrationPage - Selecting department: ECE
+2025-08-05 11:47:39.187 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 11:47:39.187 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 26/November/2002
+2025-08-05 11:47:39.187 [main] INFO  pages.StudentRegistrationPage - Selecting day: 26
+2025-08-05 11:47:39.333 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 11:47:39.333 [main] INFO  pages.StudentRegistrationPage - Selecting month: November
+2025-08-05 11:47:39.480 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 11:47:39.482 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2002
+2025-08-05 11:47:39.633 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 11:47:39.634 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 11:47:39.634 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Male
+2025-08-05 11:47:39.731 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 11:47:39.731 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 11:47:39.883 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 11:47:39.884 [main] INFO  pages.StudentRegistrationPage - Selecting city: Chennai
+2025-08-05 11:47:40.033 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 11:47:40.033 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 11:47:40.185 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 11:47:40.185 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 80
+2025-08-05 11:47:40.331 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 11:47:40.332 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 85
+2025-08-05 11:47:40.482 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 11:47:40.483 [main] INFO  pages.StudentRegistrationPage - Clicking photo button
+2025-08-05 11:47:40.589 [main] INFO  pages.StudentRegistrationPage - Photo button clicked successfully
+2025-08-05 11:47:42.792 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 11:47:42.886 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 11:47:44.924 [main] INFO  hooks.Hooks - Scenario passed: Test 1 - Register first student from Excel data
+2025-08-05 11:47:45.141 [main] INFO  hooks.Hooks - Screenshot captured: Test 1 - Register first student from Excel data
+2025-08-05 11:47:45.959 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 11:47:46.932 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 11:47:46.933 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 11:47:48.276 [main] INFO  pages.StudentRegistrationPage - Setting student name: Dushyant Mehta
+2025-08-05 11:47:48.445 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 11:47:48.445 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Demo
+2025-08-05 11:47:48.677 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 11:47:48.678 [main] INFO  pages.StudentRegistrationPage - Setting contact number: 9876543210
+2025-08-05 11:47:48.872 [main] INFO  pages.StudentRegistrationPage - Contact number set successfully
+2025-08-05 11:47:48.872 [main] INFO  pages.StudentRegistrationPage - Setting email ID: dosa@gmail.com
+2025-08-05 11:47:49.093 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 11:47:49.093 [main] INFO  pages.StudentRegistrationPage - Selecting department: CSE
+2025-08-05 11:47:49.327 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 11:47:49.328 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 16/February/2002
+2025-08-05 11:47:49.328 [main] INFO  pages.StudentRegistrationPage - Selecting day: 16
+2025-08-05 11:47:49.486 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 11:47:49.486 [main] INFO  pages.StudentRegistrationPage - Selecting month: February
+2025-08-05 11:47:49.666 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 11:47:49.666 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2002
+2025-08-05 11:47:49.836 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 11:47:49.836 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 11:47:49.836 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Male
+2025-08-05 11:47:49.939 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 11:47:49.940 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 11:47:50.082 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 11:47:50.082 [main] INFO  pages.StudentRegistrationPage - Selecting city: Chennai
+2025-08-05 11:47:50.228 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 11:47:50.228 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 11:47:50.377 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 11:47:50.377 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 82
+2025-08-05 11:47:50.526 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 11:47:50.526 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 77
+2025-08-05 11:47:50.666 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 11:47:50.668 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 11:47:50.780 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 11:47:50.839 [main] INFO  hooks.Hooks - Scenario passed: Test 2 - Register second student from Excel data
+2025-08-05 11:47:51.061 [main] INFO  hooks.Hooks - Screenshot captured: Test 2 - Register second student from Excel data
+2025-08-05 11:47:51.527 [main] INFO  hooks.Hooks - Setting up browser and initializing driver
+2025-08-05 11:47:52.485 [main] INFO  hooks.Hooks - Browser setup completed successfully
+2025-08-05 11:47:52.489 [main] INFO  pages.StudentRegistrationPage - StudentRegistrationPage initialized
+2025-08-05 11:47:55.521 [main] INFO  pages.StudentRegistrationPage - Setting student name: Shanti Devi
+2025-08-05 11:47:55.677 [main] INFO  pages.StudentRegistrationPage - Student name set successfully
+2025-08-05 11:47:55.677 [main] INFO  pages.StudentRegistrationPage - Setting father name: Mr. Test
+2025-08-05 11:47:55.894 [main] INFO  pages.StudentRegistrationPage - Father name set successfully
+2025-08-05 11:47:55.894 [main] INFO  pages.StudentRegistrationPage - Setting email ID: shanti@gmail.com
+2025-08-05 11:47:56.116 [main] INFO  pages.StudentRegistrationPage - Email ID set successfully
+2025-08-05 11:47:56.117 [main] INFO  pages.StudentRegistrationPage - Selecting department: CSE
+2025-08-05 11:47:56.306 [main] INFO  pages.StudentRegistrationPage - Department selected successfully
+2025-08-05 11:47:56.306 [main] INFO  pages.StudentRegistrationPage - Setting date of birth: 12/March/2001
+2025-08-05 11:47:56.306 [main] INFO  pages.StudentRegistrationPage - Selecting day: 12
+2025-08-05 11:47:56.486 [main] INFO  pages.StudentRegistrationPage - Day selected successfully
+2025-08-05 11:47:56.486 [main] INFO  pages.StudentRegistrationPage - Selecting month: March
+2025-08-05 11:47:56.649 [main] INFO  pages.StudentRegistrationPage - Month selected successfully
+2025-08-05 11:47:56.649 [main] INFO  pages.StudentRegistrationPage - Selecting year: 2001
+2025-08-05 11:47:56.790 [main] INFO  pages.StudentRegistrationPage - Year selected successfully
+2025-08-05 11:47:56.790 [main] INFO  pages.StudentRegistrationPage - Date of birth set successfully
+2025-08-05 11:47:56.790 [main] INFO  pages.StudentRegistrationPage - Selecting gender: Female
+2025-08-05 11:47:56.879 [main] INFO  pages.StudentRegistrationPage - Gender selected successfully
+2025-08-05 11:47:56.879 [main] INFO  pages.StudentRegistrationPage - Selecting country: India
+2025-08-05 11:47:57.024 [main] INFO  pages.StudentRegistrationPage - Country selected successfully
+2025-08-05 11:47:57.024 [main] INFO  pages.StudentRegistrationPage - Selecting city: Coimbatore
+2025-08-05 11:47:57.170 [main] INFO  pages.StudentRegistrationPage - City selected successfully
+2025-08-05 11:47:57.171 [main] INFO  pages.StudentRegistrationPage - Selecting state: Tamilnadu
+2025-08-05 11:47:57.314 [main] INFO  pages.StudentRegistrationPage - State selected successfully
+2025-08-05 11:47:57.314 [main] INFO  pages.StudentRegistrationPage - Setting HSC marks: 81
+2025-08-05 11:47:57.464 [main] INFO  pages.StudentRegistrationPage - HSC marks set successfully
+2025-08-05 11:47:57.464 [main] INFO  pages.StudentRegistrationPage - Setting SSLC marks: 80
+2025-08-05 11:47:57.629 [main] INFO  pages.StudentRegistrationPage - SSLC marks set successfully
+2025-08-05 11:47:57.629 [main] INFO  pages.StudentRegistrationPage - Clicking photo button
+2025-08-05 11:47:57.752 [main] INFO  pages.StudentRegistrationPage - Photo button clicked successfully
+2025-08-05 11:47:59.915 [main] INFO  pages.StudentRegistrationPage - Clicking Add Student button
+2025-08-05 11:47:59.991 [main] INFO  pages.StudentRegistrationPage - Add Student button clicked successfully
+2025-08-05 11:48:00.129 [main] INFO  hooks.Hooks - Scenario passed: Test 3 - Register third student from Excel data
+2025-08-05 11:48:00.340 [main] INFO  hooks.Hooks - Screenshot captured: Test 3 - Register third student from Excel data
